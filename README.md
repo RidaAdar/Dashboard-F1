@@ -1,4 +1,8 @@
-# 🏎️ Dashboard Power BI - Analyse des Performances F1
+<p align="center">
+  <img src="formula-1-logo-0.png" alt="Logo Formula 1" width="120">
+</p>
+
+#                           Dashboard Power BI – Analyse des Performances F1
 
 ![Dashboard F1](dashboard_f1.png)
 
@@ -29,8 +33,8 @@ L’objectif est de visualiser les données clés de manière claire et intuitiv
 
 ## Contenu du dépôt
 - `dashboard_f1.pbix` → fichier Power BI
-- `assets/dashboard_f1.png` → capture d’écran du dashboard
-- (Optionnel) `data/` → fichiers CSV ou scripts pour générer les données
+- `dashboard_f1.png` → capture d’écran du dashboard
+
 
 ## Utilisation
 1. Ouvrir le fichier `.pbix` dans **Power BI Desktop**.
