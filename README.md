@@ -1,6 +1,6 @@
 # 🏎️ Dashboard Power BI - Analyse des Performances F1
 
-![Dashboard F1](assets/dashboard_f1.png)
+![Dashboard F1](dashboard_f1.png)
 
 ## Description
 Ce projet présente un **tableau de bord Power BI interactif** permettant d’analyser les performances des pilotes et des constructeurs en Formule 1.  
